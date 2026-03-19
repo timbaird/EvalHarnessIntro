@@ -1,0 +1,161 @@
+{
+    "metadata": {
+        "version": "1.0",
+        "description": "Mini eval question bank — 20 questions for benchmarking LLMs",
+        "total_questions": 20,
+        "scoring_methods": {
+            "exact_match": 12,
+            "llm_judge": 8
+        }
+    },
+    "questions": [
+        {
+            "id": 1,
+            "question": "What is the capital of France?",
+            "expected_answer": "Paris",
+            "scoring_method": "exact_match",
+            "category": "geography"
+        },
+        {
+            "id": 2,
+            "question": "What is the boiling point of water in degrees Celsius?",
+            "expected_answer": "100",
+            "scoring_method": "exact_match",
+            "category": "science"
+        },
+        {
+            "id": 3,
+            "question": "Which planet is closest to the Sun?",
+            "expected_answer": "Mercury",
+            "scoring_method": "exact_match",
+            "category": "science"
+        },
+        {
+            "id": 4,
+            "question": "What is the chemical symbol for gold?",
+            "expected_answer": "Au",
+            "scoring_method": "exact_match",
+            "category": "science"
+        },
+        {
+            "id": 5,
+            "question": "In what year did the Berlin Wall fall?",
+            "expected_answer": "1989",
+            "scoring_method": "exact_match",
+            "category": "history"
+        },
+        {
+            "id": 6,
+            "question": "What is the largest ocean on Earth?",
+            "expected_answer": "Pacific",
+            "scoring_method": "exact_match",
+            "category": "geography"
+        },
+        {
+            "id": 7,
+            "question": "How many sides does a hexagon have?",
+            "expected_answer": "6",
+            "scoring_method": "exact_match",
+            "category": "math"
+        },
+        {
+            "id": 8,
+            "question": "Who wrote the play Romeo and Juliet?",
+            "expected_answer": "Shakespeare",
+            "scoring_method": "exact_match",
+            "category": "literature"
+        },
+        {
+            "id": 9,
+            "question": "What is the chemical formula for water?",
+            "expected_answer": "H2O",
+            "scoring_method": "exact_match",
+            "category": "science"
+        },
+        {
+            "id": 10,
+            "question": "What is the square root of 144?",
+            "expected_answer": "12",
+            "scoring_method": "exact_match",
+            "category": "math"
+        },
+        {
+            "id": 11,
+            "question": "Which language has the most native speakers worldwide?",
+            "expected_answer": "Mandarin",
+            "scoring_method": "exact_match",
+            "category": "general_knowledge"
+        },
+        {
+            "id": 12,
+            "question": "What is the currency of Japan?",
+            "expected_answer": "yen",
+            "scoring_method": "exact_match",
+            "category": "general_knowledge"
+        },
+        {
+            "id": 13,
+            "question": "Explain what photosynthesis is in 2-3 sentences.",
+            "expected_answer": "Photosynthesis is the process by which plants convert sunlight, water, and carbon dioxide into glucose and oxygen.",
+            "scoring_method": "llm_judge",
+            "category": "science",
+            "judge_criteria": "The answer should mention: (1) plants or organisms that perform it, (2) sunlight or light energy as input, (3) conversion of CO2 and water into glucose/sugar and oxygen. Score 5 if all three are covered accurately, 3-4 if partially covered, 1-2 if mostly wrong or missing key concepts."
+        },
+        {
+            "id": 14,
+            "question": "What are three benefits of regular exercise?",
+            "expected_answer": "Regular exercise improves cardiovascular health, helps maintain healthy weight, and boosts mental health and mood.",
+            "scoring_method": "llm_judge",
+            "category": "health",
+            "judge_criteria": "The answer should list at least three distinct, legitimate health benefits of exercise. Score 5 if three or more valid benefits are clearly stated, 3-4 if two benefits or benefits are vague, 1-2 if fewer than two or benefits are incorrect."
+        },
+        {
+            "id": 15,
+            "question": "Explain the difference between a list and a tuple in Python.",
+            "expected_answer": "Lists are mutable (can be changed after creation) while tuples are immutable (cannot be changed). Lists use square brackets [] and tuples use parentheses ().",
+            "scoring_method": "llm_judge",
+            "category": "programming",
+            "judge_criteria": "The answer must mention mutability as the key difference — lists are mutable, tuples are immutable. Bonus for mentioning syntax differences ([] vs ()) or performance implications. Score 5 if mutability is clearly explained, 3-4 if partially correct, 1-2 if wrong or confuses the two."
+        },
+        {
+            "id": 16,
+            "question": "Why is the sky blue? Give a brief scientific explanation.",
+            "expected_answer": "The sky appears blue because of Rayleigh scattering — sunlight is scattered by molecules in the atmosphere, and shorter blue wavelengths are scattered more than longer red wavelengths.",
+            "scoring_method": "llm_judge",
+            "category": "science",
+            "judge_criteria": "The answer should mention scattering of sunlight (Rayleigh scattering) and that shorter wavelengths (blue) are scattered more than longer wavelengths. Score 5 if both concepts are accurate, 3-4 if partially explained, 1-2 if fundamentally wrong."
+        },
+        {
+            "id": 17,
+            "question": "What is the greenhouse effect and why does it matter?",
+            "expected_answer": "The greenhouse effect is when gases in Earth's atmosphere trap heat from the sun, warming the planet. It matters because increased greenhouse gases from human activity are causing global warming and climate change.",
+            "scoring_method": "llm_judge",
+            "category": "science",
+            "judge_criteria": "The answer should explain: (1) greenhouse gases trap heat in the atmosphere, (2) this warms the planet, (3) why it matters (climate change, human impact, or environmental consequences). Score 5 if all three points are covered, 3-4 if the mechanism is explained but significance is weak, 1-2 if fundamentally inaccurate."
+        },
+        {
+            "id": 18,
+            "question": "Explain what an API is as if talking to a non-technical person.",
+            "expected_answer": "An API is like a waiter in a restaurant — it takes your request to the kitchen (another system) and brings back the result. It lets different software programs talk to each other.",
+            "scoring_method": "llm_judge",
+            "category": "programming",
+            "judge_criteria": "The answer should explain APIs in simple, accessible language without excessive jargon. It should convey that an API is an interface that lets different software systems communicate. Bonus for a helpful analogy. Score 5 if clear and accessible, 3-4 if correct but too technical, 1-2 if confusing or wrong."
+        },
+        {
+            "id": 19,
+            "question": "Describe three key causes of World War I.",
+            "expected_answer": "Key causes include the alliance system dividing Europe into rival blocs, militarism and arms races between major powers, and rising nationalism particularly in the Balkans. The assassination of Archduke Franz Ferdinand was the immediate trigger.",
+            "scoring_method": "llm_judge",
+            "category": "history",
+            "judge_criteria": "The answer should list at least three legitimate causes of WWI. Common correct answers include: alliance systems, militarism, nationalism, imperialism, the assassination of Archduke Franz Ferdinand. Score 5 if three or more valid causes are clearly explained, 3-4 if causes are listed but poorly explained, 1-2 if historically inaccurate or fewer than two causes."
+        },
+        {
+            "id": 20,
+            "question": "Explain the concept of supply and demand in economics.",
+            "expected_answer": "Supply and demand is the relationship between how much of a product is available (supply) and how much people want it (demand). When demand exceeds supply, prices rise. When supply exceeds demand, prices fall.",
+            "scoring_method": "llm_judge",
+            "category": "economics",
+            "judge_criteria": "The answer should explain: (1) what supply means, (2) what demand means, (3) how they interact to affect prices. Score 5 if all three are clearly explained, 3-4 if the concepts are present but the interaction is unclear, 1-2 if fundamentally wrong or missing key components."
+        }
+    ]
+}
